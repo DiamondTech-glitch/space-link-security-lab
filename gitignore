@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+ground_log*.jsonl
+space_events.jsonl
+soc_alerts.json

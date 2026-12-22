@@ -1,0 +1,12 @@
+{"t": 10, "event": "ground_sent", "seq": 0, "cmd": "PING"}
+{"t": 10, "event": "sat_accepted", "seq": 0, "cmd": "PING"}
+{"t": 70, "event": "ground_sent", "seq": 1, "cmd": "SET_MODE"}
+{"t": 70, "event": "sat_accepted", "seq": 1, "cmd": "SET_MODE"}
+{"t": 130, "event": "ground_sent", "seq": 2, "cmd": "SET_MODE"}
+{"t": 130, "event": "sat_accepted", "seq": 2, "cmd": "SET_MODE"}
+{"t": 200, "event": "sat_rejected", "code": "REPLAY", "seq": 1}
+{"t": 300, "event": "sat_rejected", "code": "BAD_SIGNATURE", "seq": 9999}
+{"t": 310, "event": "sat_rejected", "code": "BAD_SIGNATURE", "seq": 10000}
+{"t": 320, "event": "sat_rejected", "code": "BAD_SIGNATURE", "seq": 10001}
+{"t": 330, "event": "sat_rejected", "code": "BAD_SIGNATURE", "seq": 10002}
+{"t": 500, "event": "sat_accepted", "seq": 3, "cmd": "REBOOT"}
